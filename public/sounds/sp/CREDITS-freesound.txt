@@ -1,0 +1,20 @@
+Sons issus de freesound.org, licence CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+Découpés en boucles et normalisés pour Breaklab, à partir des aperçus MP3 du site.
+
+fs_terrain.wav	jungle_loop.wav	wormmonolith	https://freesound.org/people/wormmonolith/sounds/462869/
+fs_bande.wav	Jungle study	deleted_user_2906614	https://freesound.org/people/deleted_user_2906614/sounds/269495/
+fs_cave.wav	168BPM-JUNGLE-BREAK-1.wav	mikobuntu	https://freesound.org/people/mikobuntu/sounds/424007/
+fs_coin.wav	dnbBreak170_E.wav	spinozz	https://freesound.org/people/spinozz/sounds/271044/
+fs_droite.wav	DnB Break Beat 174BPM	crash_358	https://freesound.org/people/crash_358/sounds/613928/
+fs_claire.wav	DnB Break Beat 174BPM	crash_358	https://freesound.org/people/crash_358/sounds/613929/
+fs_couches.wav	Drum n Bass loop (Drum + Perc)	Alastair_Pursloe	https://freesound.org/people/Alastair_Pursloe/sounds/156863/
+fs_congas.wav	Drum n Bass Hi-Hat Conga Loop.wav	RutgerMuller	https://freesound.org/people/RutgerMuller/sounds/51257/
+fs_rlarge.wav	Mag Reese Bass 2	magnesium1	https://freesound.org/people/magnesium1/sounds/236932/
+fs_rsouple.wav	Mag Reese Bass 1	magnesium1	https://freesound.org/people/magnesium1/sounds/236933/
+fs_ranalog.wav	Mono Poly Reese Bass.aif	Walter_Odington	https://freesound.org/people/Walter_Odington/sounds/25595/
+fs_rtube1.wav	Viral_Mod_Reese_Tube1.wav	sandizzy	https://freesound.org/people/sandizzy/sounds/25710/
+fs_rtube2.wav	Viral_Mod_Reese_Tube2.wav	sandizzy	https://freesound.org/people/sandizzy/sounds/25711/
+fs_rcrasse.wav	Filthy Reese Resample	fourge	https://freesound.org/people/fourge/sounds/233979/
+fs_renragee.wav	AngryReeseBassF0160bpm.wav	__stone__	https://freesound.org/people/__stone__/sounds/424432/
+fs_rprofonde.wav	DnB-Bass01.wav	Michael-DB	https://freesound.org/people/Michael-DB/sounds/362757/
+fs_rneuro.wav	DABROmusic_DNB_BassLoop_172[F]_Neurofunk_001.wav	DABROmusic	https://freesound.org/people/DABROmusic/sounds/266734/
